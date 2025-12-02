@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matchmaking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="site-header">
+<img id="logo" src="Conteudo/Imagens/Logo.png" alt="Logo">
+<nav>
+<a href="#site-header">Início</a>
+<a href="#Matchmaking">Matchmaking</a>
+<a href="#Fluxograma">Fluxograma</a>
+<a href="#Dados">Os Dados</a>
+<a href="#Visual">O Visual</a>
+<a href="#Sobre">Sobre Nós</a>
+</nav>
+
+<h1 id="mmk-h1">👾Matchmaking👾</h1>
+ <h2 id="mmk-h2"><span id="typewriter"></span><marquee>Entenda Como Jogadores São Conectados🎮</marquee><span class="cursor"></span></h2>
+ <p id="mmk-p">Explore uma visão clara e organizada sobre o processo que define suas partidas e descobre o que acontece por trás da tela.</p>
+
+<button id="btn-cta" type="button" onclick="document.getElementById('Fluxograma').scrollIntoView({behavior: 'smooth'});">Ver O Fluxograma</button>
+</header>
+<section id="Matchmaking">
+     <h1>➥O Que É Matchmaking?🤔</h1>
+     <p>Matchmaking em jogos competitivos é o sistema que monta partidas equilibradas automaticamente. Ele junta jogadores de habilidade parecida para evitar jogos injustos, diminuir frustração e manter o jogo divertido. Também reduz tempo de espera, considera região para diminuir o ping e usa ferramentas anti-trapaça.
+
+O sistema usa um rating de habilidade (como MMR ou SR), que aumenta quando você ganha e diminui quando perde. O algoritmo tenta sempre colocar pessoas com rating parecido, buscando cerca de 50% de chance de vitória para cada lado. Para isso, analisa dados como desempenho, histórico recente, latência, modo de jogo e composição da equipe.
+
+Algoritmos comuns incluem sistemas baseados em Elo, machine learning e ajustes especiais para calibrar jogadores novos ou eventos.</p>
+</section>
+<hr>
+<section id="Fluxograma">
+    <div id="linha">
+        <div id="texto">
+    <h1>➥Fluxograma⚙️</h1>
+    <p>O processo de matchmaking começa quando o jogador entra na fila. O sistema coleta informações como MMR e ping para definir a faixa inicial de busca. A partir disso, ele procura outros jogadores compatíveis. Se não houver jogadores suficientes, a faixa é gradualmente ampliada até que o número mínimo seja alcançado.
+Com os jogadores reunidos, o sistema verifica se os times estão equilibrados em termos de habilidade. Caso não estejam, ele reorganiza os times até alcançar um equilíbrio aceitável. Quando tudo está pronto, o servidor mais adequado é escolhido com base no ping e na localização dos jogadores. Por fim, a partida é formada e o processo se encerra.</p>
+</div>
+<img src="Conteudo/Imagens/FluxogramaMatchmaking.drawio.png" alt="Fluxograma">
+    </div>
+</section>
+<hr>
+<section id="Dados">
+    <div id="linhaD">
+        <div id="textoD">
+    <h1>➥Os Dados  📊</h1>
+    <p>Este modelo representa a estrutura básica de um sistema de matchmaking. Nele, cada jogador possui um rank definido, que indica seu nível de habilidade por meio do MMR. Os jogadores entram em uma fila, onde são registrados o horário de entrada, o modo de jogo escolhido e o tempo de espera. A partir dessa fila, o sistema seleciona jogadores compatíveis para formar uma partida. Cada partida é composta por vários jogadores e registra informações como horário de início, tipo da partida e seu status. Assim, o modelo mostra como jogadores, filas, ranks e partidas se relacionam para organizar partidas equilibradas e funcionais.</p> 
+    </div>
+    <img src="Conteudo/Imagens/BancoDeDados.png" alt="Dados">
+    </div>
+    </section>
+<hr>
+<section id="Psicologia">
+    <h1>Análise De Impacto🧠</h1>
+   <p> O sistema de matchmaking nesses jogos é projetado para manter os jogadores engajados ao explorar de forma estratégica vários princípios psicológicos. Um dos elementos principais é o sistema de recompensa imprevisível. Cada partida oferece a chance de uma vitória, uma derrota frustrante ou um confronto equilibrado, criando um efeito semelhante ao de uma “máquina caça-níqueis”, que incentiva o jogador a continuar jogando em busca da próxima vitória. Essa imprevisibilidade é um motivador extremamente poderoso. Além disso, o sistema gera ansiedade de desempenho. Os jogadores sabem que vencer pode aumentar seu rank, enquanto perder pode fazê-los cair, o que os mantém emocionalmente envolvidos. Outro fator importante é o FOMO o medo de ficar de fora. Como o sistema emparelha jogadores de habilidades semelhantes, existe uma sensação constante de progresso e comparação social. Ver outros subindo de rank ou recebendo recompensas faz o jogador sentir que também deve continuar jogando para não perder oportunidades. Por fim, o matchmaking simplifica toda a experiência ao encontrar automaticamente adversários do mesmo nível, reduzindo o esforço necessário e incentivando um ciclo contínuo de jogo. Quanto mais fácil é entrar em uma partida, maior a tendência de o jogador repetir o comportamento.
+</section>
+</body>
+</html>

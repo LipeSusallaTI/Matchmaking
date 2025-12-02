@@ -1,0 +1,284 @@
+:root {
+    --cor-fundo: #121212;
+    --cor-fundo-card: #1e1e1e;
+    --cor-borda: #333333;
+    --cor-primaria: #00f2ea;
+    --cor-texto-principal: #e0e0e0;
+    --cor-texto-secundario: #a0a0a0;
+    --sombra-glow: 0 0 15px #02807b;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-principal);
+    line-height: 1.7;
+}
+#site-header {
+    background-color: rgba(18, 18, 18, 0.8);
+    padding: 1rem 0;
+    width: 100%;
+    top: 0;
+}
+
+#logo {
+    height: 200px;
+    margin: 250px;
+    margin: 0;
+    position: absolute;
+    top: 30px;
+    left: 40px;
+}
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+    margin-top: 20px;
+    margin-right: 50px;
+}
+nav a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-size: 20px;
+
+}
+nav a:hover {
+    color: var(--cor-texto-principal);
+    transition: 0.3s;
+     transform: translateY(-3px);
+    
+}
+#mmk-h1 {  
+    text-align: center;
+    margin-top: 200px;
+    font-size:  clamp(2.5rem, 5vw, 5rem);
+    color: var(--cor-texto-principal);
+
+}
+#mmk-h1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+
+}
+#mmk-h2 {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+    color: var(--cor-primaria);
+    margin: 10px 0 20px;
+    font-weight: 400;
+    height: 4rem; 
+    width: min(90%, 60ch);
+    max-width: 800px;
+    margin-inline: auto;
+    padding: 0 1rem;
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+#mmk-p {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: var(--cor-texto-secundario);
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 1rem;
+}
+#btn-cta {
+    margin-top: 40px;
+    padding: 14px 32px;
+    background-color: var(--cor-texto-principal);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    color: var(--);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    display: block;
+    margin: 40px auto 0;
+    text-align: center;
+
+}
+
+#btn-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-glow), 0 10px 30px rgba(0,0,0,0.6);
+    background-color : var(--cor-primaria);
+}
+#btn-cta:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    opacity: 0.9;
+}
+#Fluxograma {
+    padding: 2rem;
+}
+#Fluxograma h1{
+    justify-content: flex-start;
+    margin-top: 50px;
+    font-size: 90px;
+    color: var(--cor-texto-principal);
+    
+}
+#Fluxograma h1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#Fluxograma p{
+    font-size: 18px;
+    color: var(--cor-texto-secundario);
+    margin-bottom: 40px;
+    text-align: left;
+    max-width: 500px;
+}
+#Fluxograma img {
+    height: 350px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 12px;
+    margin-top: 150px;
+    margin-left: -250px;
+}
+#Fluxograma img:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+        box-shadow: var(--sombra-glow);
+}
+#linha {
+    display: flex;
+    align-items: center;  
+    gap: 20px;          
+}
+
+#texto {
+ margin: 20px;        
+}
+
+#Dados h1{
+    justify-content: flex-start;
+    margin-top: 50px;
+    font-size: 90px;
+    color: var(--cor-texto-principal);
+    
+}
+#Dados h1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#Dados p{
+    font-size: 18px;
+    color: var(--cor-texto-secundario);
+    margin-bottom: 40px;
+    text-align: left;
+    max-width: 600px;
+}
+#Dados img {
+    height: 390px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 12px;
+    margin-top: 150px;
+    margin-right: 120px;
+}
+#Dados img:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+        box-shadow: var(--sombra-glow);
+}
+#linhaD {
+    display: flex;
+    align-items: center;  
+    gap: 20px;          
+}
+
+#textoD {
+    flex: 1;    
+    margin: 20px;     
+}
+ hr {
+border: none;
+height: 18px;
+width:1200px;
+margin: 60px auto;
+border-radius: 999px;
+background-color: var(--cor-primaria);
+box-shadow: 0 10px 40px rgba(2,128,123,0.18), inset 0 1px 0 rgba(255,255,255,0.03), var(--sombra-glow);
+opacity: 0.98;
+transition: transform 0.35s ease, box-shadow 0.35s ease, opacity 0.35s;
+margin-top: 150px;
+}
+    hr:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--sombra-glow), 0 10px 30px rgba(0,0,0,0.6);
+        opacity: 1;
+    }
+#Psicologia h1{
+    justify-content: center; 
+    text-align: center;
+    margin-top: 50px;
+    font-size: 90px;
+}
+#Psicologia h1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#Psicologia p{
+    font-size: 18px;
+    color: var(--cor-texto-secundario);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 1rem;
+        border: 2px solid var(--cor-primaria);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(2,128,123,0.12), var(--sombra-glow);
+    background-clip: padding-box;
+    margin-bottom: 100px;
+}
+#Psicologia p:hover {
+    transition: 0.9s;
+      transform: translateY(-6px);
+}
+#Matchmaking h1{
+    justify-content: center; 
+    text-align: center;
+    margin-top: 50px;
+    font-size: 90px;
+    margin-top: 70px;
+}
+#Matchmaking h1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#Matchmaking p{
+    font-size: 18px;
+    color: var(--cor-texto-secundario);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 1rem;
+        border: 2px solid var(--cor-primaria);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(2,128,123,0.12), var(--sombra-glow);
+    background-clip: padding-box;
+    margin-bottom: 100px;
+}
+#Matchmaking p:hover {
+    transition: 0.9s;
+      transform: translateY(-6px);
+}
