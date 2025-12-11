@@ -569,7 +569,7 @@ margin-left: 430px;
 #social-links2 img:hover {
     filter: drop-shadow(0 0 10px var(--cor-primaria));
 }
-/* Tablets (768px to 1024px) */
+
 @media (max-width: 1024px) {
     nav {
         gap: 1.5rem;
@@ -606,19 +606,19 @@ margin-left: 430px;
     }
     .lado {
         width: 100%;
-        flex-direction: column; /* <-- AQUI: imagem embaixo */
+        flex-direction: column;
     }
     .linha {
         display: none;
     }
 }
 
-/* Medium phones (480px to 768px) */
+
 @media (max-width: 768px) {
 
-    /* SOBRE NÓS → manter fotos lado a lado */
+
     #imgsobre {
-        flex-direction: row !important;  /* <-- AQUI */
+        flex-direction: row !important;
         gap: 20px;
     }
 
@@ -665,14 +665,14 @@ margin-left: 430px;
     .lado {
         width: 90%;
         margin: 0 auto;
-        flex-direction: column; /* <-- AQUI: imagem embaixo */
+        flex-direction: column; 
     }
 
     #Fluxograma img,
     #Dados img {
         height: 200px;
         margin: 20px auto;
-        order: 2; /* garante imagem embaixo */
+        order: 2;
     }
     #texto, #textoD {
         order: 1;
@@ -726,7 +726,7 @@ margin-left: 430px;
     }
 }
 
-/* Small phones (320px to 480px) */
+
 @media (max-width: 480px) {
 
     #logo {
@@ -847,7 +847,7 @@ margin-left: 430px;
     }
 }
 
-/* Large screens (1025px+) */
+
 @media (min-width: 1025px) {
     .mock-container {
         gap: 40px;
