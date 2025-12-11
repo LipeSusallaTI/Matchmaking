@@ -10,17 +10,37 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+body > *:not(.blur-overlay) {
+    position: relative;
+    z-index: 1;
+}
 body {
+    margin: 0;
+  background-image: url("./Conteudo/Imagens/Background.png");
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;  
     font-family: 'Poppins', sans-serif;
     font-weight: 500;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
     background-color: var(--cor-fundo);
     color: var(--cor-texto-principal);
     line-height: 1.7;
 }
+.blur-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(20px); /* intensidade do blur */
+  background: rgba(0, 0, 0, 0.25); /* deixa mais escuro */
+  pointer-events: none; /* não atrapalha os cliques */
+    z-index: 0;
+}
+
+
 #site-header {
-    background-color: rgba(18, 18, 18, 0.8);
     padding: 1rem 0;
     width: 100%;
     top: 0;
@@ -119,6 +139,9 @@ nav a:hover {
 }
 #Fluxograma {
     padding: 2rem;
+    text-align: center;
+    justify-content: center;
+    display: flex;
 }
 #Fluxograma h1{
     justify-content: flex-start;
@@ -167,6 +190,7 @@ nav a:hover {
     margin-top: 50px;
     font-size: 90px;
     color: var(--cor-texto-principal);
+    margin-left: 27px;
     
 }
 #Dados h1:hover {
@@ -175,19 +199,27 @@ nav a:hover {
     transition: 0.9s;
       transform: translateY(-3px);
 }
+#Dados {
+    display: flex;   
+    align-items: center; 
+    justify-content: center;
+    margin-top: -200px;
+}
+
 #Dados p{
-    font-size: 18px;
+ font-size: 18px;
     color: var(--cor-texto-secundario);
-    margin-bottom: 40px;
     text-align: left;
     max-width: 600px;
+    margin-top:700px;
+    margin-left: -100px;
 }
 #Dados img {
-    height: 390px;
+   height: 390px;
     border: 2px solid var(--cor-primaria);
     border-radius: 12px;
-    margin-top: 150px;
-    margin-right: 120px;
+    margin: 0;
+    margin-top: -500px;
 }
 #Dados img:hover {
     transform: scale(1.02);
@@ -282,3 +314,546 @@ margin-top: 150px;
     transition: 0.9s;
       transform: translateY(-6px);
 }
+
+.mock-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+
+.lado {
+    width: 45%;
+    min-width: 300px;
+}
+
+
+.lado img {
+    width: 100%;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(2,128,123,0.12), var(--sombra-glow);
+    margin-bottom: 20px;
+}
+
+.lado img:hover {
+    transform: scale(1.01);
+    transition: 0.3s;
+    box-shadow: var(--sombra-glow);
+}
+
+.lado p {
+    line-height: 1.7;
+    color: var(--cor-texto-principal);
+}
+
+
+.linha {
+    width: 18px;
+    height: 500px;
+    background: var(--cor-primaria);
+    border-radius: 20px;
+    box-shadow: var(--sombra-glow);
+    min-height: 300px;
+}
+
+#Visual h1 {
+    margin-top: 50px;
+    font-size: 90px;
+    color: var(--cor-texto-principal);
+    justify-content: flex-start;
+    margin-left: 37px;
+}
+
+#Visual h1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+    transform: translateY(-3px);
+}
+
+#Visual h3 {
+    font-size: 30px;
+    color: var(--cor-texto-secundario);
+    padding-left: 95px;
+    margin-top: -30px;
+}
+#Desch1{
+    justify-content: center; 
+    text-align: center;
+    margin-top: 50px;
+    font-size: 90px;
+}
+#Desch1:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#Desc{
+    font-size: 18px;
+    color: var(--cor-texto-secundario);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 1rem;
+        border: 2px solid var(--cor-primaria);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(2,128,123,0.12), var(--sombra-glow);
+    background-clip: padding-box;
+    margin-bottom: 100px;
+}
+#Desc:hover {
+    transition: 0.9s;
+      transform: translateY(-6px);
+}
+#Sobre img {
+   height: 400px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 12px;
+    margin: 20px;
+    box-shadow: 0 8px 30px rgba(2,128,123,0.12), var(--sombra-glow);
+    margin-bottom: 100px;
+}
+#Sobre img:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+        box-shadow: var(--sombra-glow);
+}
+#imgsobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+#lu {
+    font-size: 50px;
+    color: var(--cor-texto-principal);
+    margin-top: -80px;
+    text-align: center;
+    margin-right: 420px;
+}
+#lu:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#lup {
+    font-size: 25px;
+    color: var(--cor-texto-secundario);
+    text-align: center;
+    margin-right: 420px;
+}
+#fi {
+    font-size: 50px;
+    color: var(--cor-texto-principal);
+    margin-top: -228px;
+    text-align: center;
+    margin-left: 420px;
+}
+#fi:hover {
+    color: var(--cor-primaria);
+    text-shadow: var(--sombra-glow);
+    transition: 0.9s;
+      transform: translateY(-3px);
+}
+#fip {
+    font-size: 25px;
+    color: var(--cor-texto-secundario);
+    text-align: center;
+    margin-left: 420px;
+    }
+
+    footer {
+        background-color: rgba(18, 18, 18, 0.95);
+        border-top: 2px solid var(--cor-primaria);
+        padding: 3rem 2rem;
+        margin-top: 100px;
+        box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+    }
+
+    footer .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-bottom: 2rem;
+        background-color: var(--cor-fundo-card);
+        border: 2px solid var(--cor-primaria);
+        border-radius: 12px;
+        padding: 2rem;
+        box-shadow: 0 8px 30px rgba(2,128,123,0.12), var(--sombra-glow);
+    }
+
+    footer h3 {
+        color: var(--cor-primaria);
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    footer p {
+        color: var(--cor-texto-secundario);
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    footer a {
+        color: var(--cor-texto-principal);
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    footer a:hover {
+        color: var(--cor-primaria);
+        text-shadow: var(--sombra-glow);
+    }
+
+    footer ul {
+        list-style: none;
+    }
+
+    footer ul li {
+        margin-bottom: 0.8rem;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding-top: 2rem;
+        border-top: 1px solid var(--cor-borda);
+        color: var(--cor-texto-secundario);
+        font-size: 0.9rem;
+    } 
+#social-links img {
+    width: 100px;
+    height: 100px;
+    margin: 0 10px;
+    transition: filter 0.3s;
+    justify-content: center;
+
+    
+}
+#social-links {
+display: flex;
+justify-content: center;
+align-items: center;
+margin-right: 430px;
+}
+#social-links img:hover {
+    filter: drop-shadow(0 0 10px var(--cor-primaria));
+}
+#social-links2 img {
+    width: 100px;
+    height: 100px;
+    margin: 0 10px;
+    transition: filter 0.3s;
+    justify-content: center;
+
+    
+}
+#social-links2 {
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 430px;
+}
+#social-links2 img:hover {
+    filter: drop-shadow(0 0 10px var(--cor-primaria));
+}
+/* Tablets (768px to 1024px) */
+@media (max-width: 1024px) {
+    nav {
+        gap: 1.5rem;
+        margin-right: 30px;
+    }
+    nav a {
+        font-size: 18px;
+    }
+    #mmk-h1 {
+        margin-top: 150px;
+    }
+    #Fluxograma h1,
+    #Dados h1,
+    #Psicologia h1,
+    #Matchmaking h1,
+    #Visual h1,
+    #Desch1 {
+        font-size: 60px;
+    }
+    #Fluxograma img,
+    #Dados img {
+        height: 280px;
+        margin-left: 0;
+    }
+    #Dados p {
+        margin-top: 400px;
+        margin-left: 0;
+    }
+    hr {
+        width: 90%;
+    }
+    .mock-container {
+        gap: 20px;
+    }
+    .lado {
+        width: 100%;
+        flex-direction: column; /* <-- AQUI: imagem embaixo */
+    }
+    .linha {
+        display: none;
+    }
+}
+
+/* Medium phones (480px to 768px) */
+@media (max-width: 768px) {
+
+    /* SOBRE NÓS → manter fotos lado a lado */
+    #imgsobre {
+        flex-direction: row !important;  /* <-- AQUI */
+        gap: 20px;
+    }
+
+    #logo {
+        height: 120px;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    nav {
+        margin-right: 0;
+        margin-top: 10px;
+        flex-direction: row;
+        justify-content: center;
+        padding: 0 1rem;
+    }
+    nav a {
+        font-size: 18px;
+    }
+    #mmk-h1 {
+        margin-top: 100px;
+        font-size: clamp(1.8rem, 4vw, 3rem);
+    }
+    #mmk-h2 {
+        font-size: clamp(1rem, 2.5vw, 1.5rem);
+        height: auto;
+        white-space: normal;
+    }
+    #Fluxograma,
+    #Dados {
+        flex-direction: column;
+        margin-top: 0;
+    }
+    #Fluxograma h1,
+    #Dados h1,
+    #Psicologia h1,
+    #Matchmaking h1,
+    #Visual h1,
+    #Desch1 {
+        font-size: 40px;
+        margin-left: 0;
+    }
+
+    .lado {
+        width: 90%;
+        margin: 0 auto;
+        flex-direction: column; /* <-- AQUI: imagem embaixo */
+    }
+
+    #Fluxograma img,
+    #Dados img {
+        height: 200px;
+        margin: 20px auto;
+        order: 2; /* garante imagem embaixo */
+    }
+    #texto, #textoD {
+        order: 1;
+        text-align: center;
+    }
+    #Fluxograma p,
+    #Dados p {
+        margin-top: 0;
+        margin-left: 0;
+        text-align: center;
+        font-size: 14px;
+        max-width: 90%;
+    }
+    #Psicologia p, #Matchmaking p, #Desc {
+        font-size: 14px;
+        padding: 15px;
+        max-width: 85%;
+    }
+    #Visual h3 {
+        padding-left: 0;
+        text-align: center;
+    }
+    hr {
+        width: 70%;
+        height: 10px;
+        margin: 40px auto;
+    }
+
+    #lu, #fi {
+        margin: 10px auto;
+        font-size: 35px;
+    }
+    #lup, #fip {
+        margin: 5px auto;
+        font-size: 18px;
+    }
+    #social-links,
+    #social-links2 {
+        margin: 10px auto;
+    }
+    #social-links img,
+    #social-links2 img {
+        width: 70px;
+        height: 70px;
+    }
+    .lado img {
+        height: 200px;
+    }
+    .lado p {
+        padding: 0 1rem;
+    }
+}
+
+/* Small phones (320px to 480px) */
+@media (max-width: 480px) {
+
+    #logo {
+        height: 80px;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    nav {
+        flex-direction: row;
+        gap: 0.8rem;
+        margin-right: 0;
+        margin-top: 80px;
+        padding: 0 0.5rem;
+        justify-content: center;
+    }
+    nav a {
+        font-size: 14px;
+    }
+    #site-header {
+        padding: 1rem 0;
+    }
+    #mmk-h1 {
+        margin-top: 80px;
+        font-size: clamp(1.5rem, 3vw, 2.5rem);
+    }
+    #mmk-h2 {
+        font-size: clamp(0.9rem, 2vw, 1.2rem);
+    }
+    #mmk-p {
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        padding: 0 0.5rem;
+    }
+    #btn-cta {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+    #Fluxograma h1,
+    #Dados h1,
+    #Psicologia h1,
+    #Matchmaking h1,
+    #Visual h1,
+    #Desch1 {
+        font-size: 28px;
+        margin: 30px 0;
+    }
+
+    .lado {
+        width: 90%;
+        margin: 0 auto;
+        flex-direction: column;  
+    }
+
+    #Fluxograma {
+        margin-top: -300px;
+        margin-left: 50px;
+    }
+
+    #Fluxograma img {
+        margin-top: 1000px;
+        margin-left: -370px;
+    }
+    
+
+    #Dados img {
+        height: 180px;
+        margin: 15px auto;
+        order: 2;
+    }
+    #texto, #textoD {
+        order: 1;
+        text-align: center;
+    }
+    #Fluxograma p,
+    #Dados p {
+        font-size: 14px;
+        text-align: center;
+        max-width: 90%;
+        margin: 0 auto;
+    }
+    #Psicologia p, #Matchmaking p, #Desc {
+        font-size: 13px;
+        padding: 12px;
+        max-width: 85%;
+    }
+    hr {
+        width: 60%;
+        height: 8px;
+        margin: 30px auto;
+    }
+
+    #lu, #fi {
+
+        font-size: 28px;
+    }
+    #lup, #fip {
+        margin: 5px auto;
+        font-size: 16px;
+    }
+
+    #social-links,
+    #social-links2 {
+        margin: 10px auto;
+        flex-direction: row;
+    }
+    #social-links img,
+    #social-links2 img {
+        width: 60px;
+        height: 60px;
+        margin: 5px;
+    }
+
+    .lado img {
+        height: 150px;
+    }
+    .lado p {
+        padding: 0 1rem;
+    }
+}
+
+/* Large screens (1025px+) */
+@media (min-width: 1025px) {
+    .mock-container {
+        gap: 40px;
+    }
+    .lado {
+        width: 35%;
+    }
+}
+
